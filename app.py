@@ -25,7 +25,7 @@ if "Disruption_Occurred" in df:
 c3.metric("Rata-rata lead time", f"{df['Lead_Time_Days'].mean():.1f} hari")
 c4.metric("Median lead time", f"{df['Lead_Time_Days'].median():.1f} hari")
 
-st.subheader("Pembagian metode per anggota")
+st.subheader("Anggota Kelompok")
 st.table(pd.DataFrame({
     "Anggota": ["Michelle Dhena Widjaya", "Nasya Nauli Siregar",
                 "Owen Aurelius Budhiman", "Raphael Valerian Wisman"],
