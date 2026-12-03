@@ -8,8 +8,7 @@ st.set_page_config(page_title="Supply Chain Risk Clustering", page_icon="🚢", 
 st.title("🚢 Segmentasi Risiko Supply Chain Global")
 st.markdown(
     "Dashboard **clustering** untuk proyek *Analisis Risiko Supply Chain Global terhadap "
-    "Kinerja Logistik 2024–2025* (Group 6, UMN). Setiap anggota kelompok memakai **metode clustering berbeda** "
-    "pada 6 variabel numerik yang sama."
+    "Supply Chain Risk Global 2024–2025* (Group 6, UMN). "
 )
 
 with st.sidebar:
@@ -30,8 +29,6 @@ st.subheader("Pembagian metode per anggota")
 st.table(pd.DataFrame({
     "Anggota": ["Michelle Dhena Widjaya", "Nasya Nauli Siregar",
                 "Owen Aurelius Budhiman", "Raphael Valerian Wisman"],
-    "Metode": ["K-Means", "Hierarchical (Agglomerative)", "DBSCAN", "Gaussian Mixture (GMM)"],
-    "Halaman": ["1 KMeans", "2 Hierarchical", "3 DBSCAN", "4 GMM"],
 }))
 st.info("Halaman **5 Compare & Predict** membandingkan keempat metode dan memprediksi segmen untuk pengiriman baru.")
 
